@@ -103,8 +103,10 @@ new Cliente("Ana Silva", telefon, "ana.silva@email.com", enderec)
 teste = []
 for(let x of Clientes){
     teste.push(x.Nome)
+    console.log(x.info)
 }
 
 for(x in teste.sort()){
     console.log(teste[x])
 }
+
